@@ -7,4 +7,5 @@ Auf der Karte befinden sich Inseln welche unterschiedlich stark Bevölkert sind.
 Nach dem Anlegen des Schiffes im Hafen kann der Spieler das Segelboot verlassen und so von der Seekarte auf eine Landkarte wechseln auf der er dann rumlaufen kann.
 
 Brainstorming:
+
 Man könnte mit dem Boot zum fischen raus fahren. Den Fang mit Salz pökeln oder mit Holz und einem Ofen räuchern. Diesen so haltbar gemachten Fisch, in den Häfen verkaufen.
